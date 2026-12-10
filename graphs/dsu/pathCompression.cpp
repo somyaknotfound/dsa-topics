@@ -26,7 +26,7 @@ class DisjointSet {
     }
 
     bool find(int u, int v) {
-        return (findUpar(u) == findUpar(vector));
+        return (findUpar(u) == findUpar(v));
     }
 
     void unionByRank(int u, int v) {
